@@ -7,8 +7,8 @@ TP3 Automatisation — BUT INFO 3. Suivez l'énoncé du TP.
 ## Équipe
 
 | Nom | Rôle |
-|---|---|
-| | |
+|FREY Thomas|Propriétaire du repo et des autres app|
+|STILLE Evan| Membre du groupe |
 
 ## Production
 
